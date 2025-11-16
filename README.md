@@ -1,0 +1,1 @@
+This repository contains my notes and documentation from various SOC-focused hands-on exercises. It includes practical experiments, analysis workflows, and observations that help me understand how real-world security monitoring, detection, and investigation processes work.
